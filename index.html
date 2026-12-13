@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PixelBuildPro | Modern Website Design</title>
+
+<meta name="description" content="PixelBuildPro creates modern, responsive and user-friendly websites for businesses and individuals.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d1b;
+    color: #f5f7ff;
+    line-height: 1.7;
+}
+
+:root {
+    --blue: #4385ff;
+    --dark: #080d1b;
+    --card: #111a2e;
+    --muted: #aab5ca;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    background: #0d1528;
+    border-bottom: 1px solid #202d46;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    color: #dce4f5;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    background:
+    radial-gradient(circle at 85% 25%, #173b77 0%, transparent 35%),
+    linear-gradient(135deg, #080d1b, #101d37);
+}
+
+.hero-content {
+    max-width: 760px;
+    padding: 85px 0;
+}
+
+.tag {
+    color: #8cb5ff;
+    font-weight: bold;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 72px);
+    line-height: 1.13;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero p {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--blue);
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #2866dc;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #647ba3;
+    margin-left: 10px;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: var(--muted);
+}
+
+.about {
+    background: #0c1427;
+}
+
+.about-content {
+    max-width: 780px;
+    margin: auto;
+    text-align: center;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+.services-grid,
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid #243451;
+    padding: 28px;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+}
+
+.card .symbol {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.projects {
+    background: #0c1427;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid #243451;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.project-image {
+    height: 175px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #142b53, #285eae);
+    font-size: 50px;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-info p {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 10px 0 18px;
+}
+
+.project-info a {
+    color: #8cb5ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.why-item {
+    padding: 20px;
+    border-left: 3px solid var(--blue);
+}
+
+.why-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact {
+    background: linear-gradient(135deg, #102344, #0c1427);
+    text-align: center;
+}
+
+.contact p {
+    color: var(--muted);
+    margin: 15px auto 25px;
+    max-width: 600px;
+}
+
+footer {
+    padding: 28px 0;
+    text-align: center;
+    background: #050916;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer strong {
+    color: white;
+}
+
+@media(max-width: 650px) {
+    .nav {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 13px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container nav">
+
+        <div class="logo">
+            PixelBuild<span>Pro.</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="tag">
+                Welcome to PixelBuildPro
+            </span>
+
+            <h1>
+                We Build Websites
+                <span>That Make an Impact.</span>
+            </h1>
+
+            <p>
+                We create modern, responsive and
+                user-friendly websites that help
+                businesses and individuals establish
+                their online presence.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore Our Work
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Contact Us
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<section class="section about" id="about">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>About PixelBuildPro</h2>
+            <p>Creative ideas. Modern websites. Better experiences.</p>
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                PixelBuildPro is an independent web
+                development brand focused on creating
+                attractive and functional websites.
+            </p>
+
+            <p>
+                We believe every business deserves
+                a professional online presence.
+                Our focus is on clean design,
+                mobile-friendly layouts and
+                easy-to-use experiences.
+            </p>
+
+        </div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Website solutions for different needs.</p>
+        </div>
+
+        <div class="services-grid">
+
+            <div class="card">
+                <div class="symbol">🌐</div>
+                <h3>Business Websites</h3>
+                <p>
+                    Modern websites that introduce
+                    your business and showcase
+                    your services.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">📱</div>
+                <h3>Responsive Design</h3>
+                <p>
+                    Websites designed to work
+                    smoothly across mobile phones,
+                    tablets and computers.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">🎨</div>
+                <h3>Website Redesign</h3>
+                <p>
+                    Improve the appearance and
+                    usability of an existing website.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="symbol">💻</div>
+                <h3>Landing Pages</h3>
+                <p>
+                    Attractive single-page websites
+                    for products, services and
+                    personal projects.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section projects" id="projects">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Our Projects</h2>
+            <p>Explore our website design demonstrations.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+
+                <div class="project-image">🍽️</div>
+
+                <div class="project-info">
+                    <h3>Restaurant Website</h3>
+
+                    <p>
+                        A modern restaurant website
+                        featuring a food menu,
+                        restaurant information
+                        and contact section.
+                        Demonstration project.
+                    </p>
+
+                    <a
+                    href="https://callmegiwadominion38-byte.github.io/delicious-bites/"
+                    target="_blank"
+                    rel="noopener">
+                        View Project →
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-image">🏢</div>
+
+                <div class="project-info">
+                    <h3>Business Website</h3>
+
+                    <p>
+                        A sample business website
+                        concept designed to introduce
+                        services and connect with
+                        potential customers.
+                    </p>
+
+                    <span class="tag">Coming soon</span>
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <div class="project-image">👨‍💻</div>
+
+                <div class="project-info">
+                    <h3>Personal Portfolio</h3>
+
+                    <p>
+                        A sample portfolio concept
+                        for presenting skills,
+                        projects and professional
+                        information.
+                    </p>
+
+                    <span class="tag">Coming soon</span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Why Choose PixelBuildPro?</h2>
+            <p>Our approach to every project.</p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-item">
+                <h3>Mobile-Friendly</h3>
+                <p>
+                    We prioritize layouts that
+                    adapt to different screen sizes.
+                </p>
+            </div>
+
+            <div class="why-item">
+                <h3>Clean Design</h3>
+                <p>
+                    We focus on clear layouts
+                    and easy navigation.
+                </p>
+            </div>
+
+            <div class="why-item">
+                <h3>Clear Communication</h3>
+                <p>
+                    We aim to understand project
+                    requirements before starting.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="container">
+
+        <h2>Have a Website Idea?</h2>
+
+        <p>
+            Let's discuss your project and explore
+            how we can bring your website idea
+            to life.
+        </p>
+
+        <a
+        href="https://wa.me/2349044663203"
+        class="btn"
+        target="_blank"
+        rel="noopener">
+            Contact Us on WhatsApp
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+
+        <p>
+            © 2026 <strong>PixelBuildPro</strong>.
+            All Rights Reserved.
+        </p>
+
+        <p>Website Design & Development</p>
+
+    </div>
+</footer>
+
+</body>
+</html>
