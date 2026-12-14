@@ -2,600 +2,708 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PixelBuildPro creates modern, responsive and professional websites for businesses and individuals.">
+  <meta name="theme-color" content="#080d1b">
+  <title>PixelBuildPro | Modern Websites That Build Your Brand</title>
 
-<title>PixelBuildPro | Modern Website Design</title>
+  <style>
+    :root {
+      --bg: #080d1b;
+      --surface: #101a2e;
+      --surface-light: #15223a;
+      --blue: #3987ff;
+      --cyan: #42d6ff;
+      --white: #f5f8ff;
+      --muted: #a6b2c8;
+      --border: rgba(255,255,255,.1);
+    }
 
-<meta name="description" content="PixelBuildPro creates modern, responsive and user-friendly websites for businesses and individuals.">
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+    }
 
-html {
-    scroll-behavior: smooth;
-}
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-body {
-    font-family: Arial, sans-serif;
-    background: #080d1b;
-    color: #f5f7ff;
-    line-height: 1.7;
-}
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
 
-:root {
-    --blue: #4385ff;
-    --dark: #080d1b;
-    --card: #111a2e;
-    --muted: #aab5ca;
-}
-
-.container {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
-}
-
-header {
-    background: #0d1528;
-    border-bottom: 1px solid #202d46;
-    padding: 18px 0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
-
-.nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-}
-
-.logo {
-    font-size: 23px;
-    font-weight: bold;
-    color: white;
-}
-
-.logo span {
-    color: var(--blue);
-}
-
-nav {
-    display: flex;
-    gap: 22px;
-}
-
-nav a {
-    color: #dce4f5;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: var(--blue);
-}
-
-.hero {
-    min-height: 590px;
-    display: flex;
-    align-items: center;
-    background:
-    radial-gradient(circle at 85% 25%, #173b77 0%, transparent 35%),
-    linear-gradient(135deg, #080d1b, #101d37);
-}
-
-.hero-content {
-    max-width: 760px;
-    padding: 85px 0;
-}
-
-.tag {
-    color: #8cb5ff;
-    font-weight: bold;
-    font-size: 13px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-}
-
-.hero h1 {
-    font-size: clamp(40px, 8vw, 72px);
-    line-height: 1.13;
-    margin: 22px 0;
-}
-
-.hero h1 span {
-    color: var(--blue);
-}
-
-.hero p {
-    max-width: 600px;
-    color: var(--muted);
-    font-size: 17px;
-    margin-bottom: 30px;
-}
-
-.btn {
-    display: inline-block;
-    background: var(--blue);
-    color: white;
-    padding: 13px 25px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: .3s;
-}
-
-.btn:hover {
-    background: #2866dc;
-    transform: translateY(-3px);
-}
-
-.btn-outline {
-    background: transparent;
-    border: 1px solid #647ba3;
-    margin-left: 10px;
-}
-
-.section {
-    padding: 85px 0;
-}
-
-.section-title {
-    text-align: center;
-    margin-bottom: 45px;
-}
-
-.section-title h2 {
-    font-size: 35px;
-    margin-bottom: 10px;
-}
-
-.section-title p {
-    color: var(--muted);
-}
-
-.about {
-    background: #0c1427;
-}
-
-.about-content {
-    max-width: 780px;
-    margin: auto;
-    text-align: center;
-}
-
-.about-content p {
-    color: var(--muted);
-    margin-top: 15px;
-}
-
-.services-grid,
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 22px;
-}
-
-.card {
-    background: var(--card);
-    border: 1px solid #243451;
-    padding: 28px;
-    border-radius: 12px;
-    transition: .3s;
-}
-
-.card:hover {
-    transform: translateY(-6px);
-    border-color: var(--blue);
-}
-
-.card .symbol {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.card h3 {
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.projects {
-    background: #0c1427;
-}
-
-.project-card {
-    background: var(--card);
-    border: 1px solid #243451;
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-.project-image {
-    height: 175px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(135deg, #142b53, #285eae);
-    font-size: 50px;
-}
-
-.project-info {
-    padding: 22px;
-}
-
-.project-info p {
-    color: var(--muted);
-    font-size: 14px;
-    margin: 10px 0 18px;
-}
-
-.project-info a {
-    color: #8cb5ff;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.why-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-}
-
-.why-item {
-    padding: 20px;
-    border-left: 3px solid var(--blue);
-}
-
-.why-item p {
-    color: var(--muted);
-    font-size: 14px;
-}
-
-.contact {
-    background: linear-gradient(135deg, #102344, #0c1427);
-    text-align: center;
-}
-
-.contact p {
-    color: var(--muted);
-    margin: 15px auto 25px;
-    max-width: 600px;
-}
-
-footer {
-    padding: 28px 0;
-    text-align: center;
-    background: #050916;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-footer strong {
-    color: white;
-}
-
-@media(max-width: 650px) {
-    .nav {
-        flex-direction: column;
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,27,.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
     }
 
     nav {
-        gap: 13px;
-        flex-wrap: wrap;
-        justify-content: center;
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
-    nav a {
-        font-size: 12px;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
     }
 
-    .hero {
-        min-height: 480px;
+    .logo {
+      width: 39px;
+      height: 39px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg,var(--blue),var(--cyan));
+      color: #07101f;
+      font-size: 19px;
+      font-weight: 900;
     }
 
-    .section {
-        padding: 60px 0;
+    .brand span {
+      color: var(--cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--cyan);
+    }
+
+    .menu-btn {
+      display: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: white;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 21px;
+      cursor: pointer;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 8px;
+      background: linear-gradient(135deg,var(--blue),var(--cyan));
+      color: #06101e;
+      font-weight: 800;
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(57,135,255,.25);
     }
 
     .btn-outline {
-        margin: 12px 0 0;
+      background: transparent;
+      border: 1px solid var(--blue);
+      color: var(--white);
     }
-}
-</style>
+
+    .hero {
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+      background:
+        radial-gradient(ellipse at 80% 30%,rgba(57,135,255,.18),transparent 45%),
+        radial-gradient(ellipse at 10% 80%,rgba(66,214,255,.08),transparent 40%);
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--cyan);
+      background: rgba(66,214,255,.08);
+      border: 1px solid rgba(66,214,255,.2);
+      padding: 7px 13px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(42px,8vw,76px);
+      line-height: 1.08;
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      background: linear-gradient(90deg,var(--blue),var(--cyan));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 610px;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    section {
+      padding: 90px 0;
+    }
+
+    .section-heading {
+      max-width: 650px;
+      margin-bottom: 42px;
+    }
+
+    .section-heading small {
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(30px,5vw,43px);
+      line-height: 1.2;
+      margin: 10px 0 14px;
+    }
+
+    .section-heading p,
+    .about-text p {
+      color: var(--muted);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .about-panel {
+      background: linear-gradient(145deg,#142746,#0d1628);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 35px;
+    }
+
+    .about-panel .big-mark {
+      font-size: 62px;
+      font-weight: 900;
+      color: var(--cyan);
+      line-height: 1.2;
+    }
+
+    .about-panel h3 {
+      font-size: 23px;
+      margin: 12px 0;
+    }
+
+    .about-panel p {
+      color: var(--muted);
+    }
+
+    .services-grid,
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .service-card,
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 27px;
+      transition: .3s;
+    }
+
+    .service-card:hover,
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--blue);
+    }
+
+    .service-icon {
+      width: 49px;
+      height: 49px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: rgba(57,135,255,.13);
+      color: var(--cyan);
+      font-size: 23px;
+      margin-bottom: 20px;
+    }
+
+    .service-card h3,
+    .project-card h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p,
+    .project-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .projects-section {
+      background: #0b1222;
+    }
+
+    .project-preview {
+      height: 155px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg,#1b3763,#14213a);
+      margin-bottom: 20px;
+      color: var(--cyan);
+      font-size: 35px;
+      font-weight: 900;
+    }
+
+    .project-tag {
+      display: inline-block;
+      color: var(--cyan);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 9px;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--cyan);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      gap: 18px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 15px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+    }
+
+    .check {
+      color: var(--cyan);
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .why-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact-box {
+      text-align: center;
+      padding: 55px 25px;
+      border-radius: 20px;
+      border: 1px solid rgba(66,214,255,.2);
+      background: linear-gradient(135deg,#122342,#101a2e);
+    }
+
+    .contact-box p {
+      color: var(--muted);
+      max-width: 560px;
+      margin: 0 auto 25px;
+    }
+
+    .contact-box a {
+      margin: 5px;
+    }
+
+    footer {
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    @media(max-width:800px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: #0b1425;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .services-grid,
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 70px 0;
+      }
+
+      .hero {
+        min-height: 540px;
+      }
+    }
+
+    @media(min-width:600px) and (max-width:800px) {
+      .services-grid,
+      .projects-grid {
+        grid-template-columns: repeat(2,1fr);
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <div class="container nav">
-
-        <div class="logo">
-            PixelBuild<span>Pro.</span>
-        </div>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-    </div>
-</header>
-
-<section class="hero" id="home">
+  <header>
     <div class="container">
+      <nav>
+        <a href="#home" class="brand">
+          <div class="logo">P</div>
+          Pixel<span>BuildPro</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
         <div class="hero-content">
+          <span class="eyebrow">CREATIVE WEB DEVELOPMENT</span>
 
-            <span class="tag">
-                Welcome to PixelBuildPro
-            </span>
+          <h1>
+            We Build Websites That
+            <span>Move Your Brand Forward.</span>
+          </h1>
 
-            <h1>
-                We Build Websites
-                <span>That Make an Impact.</span>
-            </h1>
+          <p>
+            PixelBuildPro creates clean, modern and responsive websites
+            that help businesses, brands and individuals establish a
+            strong presence online.
+          </p>
 
-            <p>
-                We create modern, responsive and
-                user-friendly websites that help
-                businesses and individuals establish
-                their online presence.
-            </p>
-
-            <a href="#projects" class="btn">
-                Explore Our Work
-            </a>
-
-            <a href="#contact" class="btn btn-outline">
-                Contact Us
-            </a>
-
+          <div class="hero-actions">
+            <a href="#projects" class="btn">Explore Our Work</a>
+            <a href="#contact" class="btn btn-outline">Let's Connect</a>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="section about" id="about">
-    <div class="container">
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <div class="section-heading">
+            <small>About PixelBuildPro</small>
+            <h2>Turning Ideas Into Digital Experiences</h2>
+            <p>
+              PixelBuildPro is a growing web-development brand focused
+              on building attractive, useful and mobile-friendly websites.
+            </p>
+          </div>
 
-        <div class="section-title">
-            <h2>About PixelBuildPro</h2>
-            <p>Creative ideas. Modern websites. Better experiences.</p>
+          <p>
+            Every project begins with an idea. Our goal is to turn that
+            idea into a website that communicates clearly, looks
+            professional and works across different screen sizes.
+          </p>
         </div>
 
-        <div class="about-content">
-
-            <p>
-                PixelBuildPro is an independent web
-                development brand focused on creating
-                attractive and functional websites.
-            </p>
-
-            <p>
-                We believe every business deserves
-                a professional online presence.
-                Our focus is on clean design,
-                mobile-friendly layouts and
-                easy-to-use experiences.
-            </p>
-
+        <div class="about-panel">
+          <div class="big-mark">P.</div>
+          <h3>Built With Creativity. Designed With Purpose.</h3>
+          <p>
+            We focus on thoughtful layouts, clear content and
+            responsive design to create a better online experience.
+          </p>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="section" id="services">
-    <div class="container">
-
-        <div class="section-title">
-            <h2>Our Services</h2>
-            <p>Website solutions for different needs.</p>
+    <section id="services">
+      <div class="container">
+        <div class="section-heading">
+          <small>What We Do</small>
+          <h2>Our Services</h2>
+          <p>
+            Practical website solutions for people and businesses
+            looking to build their online presence.
+          </p>
         </div>
 
         <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon">⌘</div>
+            <h3>Website Design</h3>
+            <p>
+              Modern website layouts designed to present your brand
+              clearly and professionally.
+            </p>
+          </article>
 
-            <div class="card">
-                <div class="symbol">🌐</div>
-                <h3>Business Websites</h3>
-                <p>
-                    Modern websites that introduce
-                    your business and showcase
-                    your services.
-                </p>
-            </div>
+          <article class="service-card">
+            <div class="service-icon">⌨</div>
+            <h3>Web Development</h3>
+            <p>
+              Functional websites built with HTML, CSS and JavaScript,
+              with attention to clean structure.
+            </p>
+          </article>
 
-            <div class="card">
-                <div class="symbol">📱</div>
-                <h3>Responsive Design</h3>
-                <p>
-                    Websites designed to work
-                    smoothly across mobile phones,
-                    tablets and computers.
-                </p>
-            </div>
-
-            <div class="card">
-                <div class="symbol">🎨</div>
-                <h3>Website Redesign</h3>
-                <p>
-                    Improve the appearance and
-                    usability of an existing website.
-                </p>
-            </div>
-
-            <div class="card">
-                <div class="symbol">💻</div>
-                <h3>Landing Pages</h3>
-                <p>
-                    Attractive single-page websites
-                    for products, services and
-                    personal projects.
-                </p>
-            </div>
-
+          <article class="service-card">
+            <div class="service-icon">▣</div>
+            <h3>Responsive Design</h3>
+            <p>
+              Websites designed to adapt to mobile phones, tablets
+              and desktop screens.
+            </p>
+          </article>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="section projects" id="projects">
-    <div class="container">
-
-        <div class="section-title">
-            <h2>Our Projects</h2>
-            <p>Explore our website design demonstrations.</p>
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <small>Selected Work</small>
+          <h2>Our Projects</h2>
+          <p>
+            A demonstration of the kind of website experiences
+            PixelBuildPro can create.
+          </p>
         </div>
 
         <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-preview">DB.</div>
+            <span class="project-tag">Restaurant Website Demo</span>
+            <h3>Delicious Bites</h3>
+            <p>
+              A restaurant website concept featuring a food menu,
+              business introduction and modern layout.
+            </p>
+            <a class="project-link"
+               href="https://callmegiwadominion38-byte.github.io/delicious-bites/"
+               target="_blank" rel="noopener noreferrer">
+              View Live Demo →
+            </a>
+          </article>
 
-            <div class="project-card">
+          <article class="project-card">
+            <div class="project-preview">PB.</div>
+            <span class="project-tag">Brand Portfolio</span>
+            <h3>PixelBuildPro</h3>
+            <p>
+              Our own portfolio website, created to introduce the
+              brand and showcase web-development work.
+            </p>
+            <a class="project-link" href="#home">View This Website →</a>
+          </article>
 
-                <div class="project-image">🍽️</div>
-
-                <div class="project-info">
-                    <h3>Restaurant Website</h3>
-
-                    <p>
-                        A modern restaurant website
-                        featuring a food menu,
-                        restaurant information
-                        and contact section.
-                        Demonstration project.
-                    </p>
-
-                    <a
-                    href="https://callmegiwadominion38-byte.github.io/delicious-bites/"
-                    target="_blank"
-                    rel="noopener">
-                        View Project →
-                    </a>
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-image">🏢</div>
-
-                <div class="project-info">
-                    <h3>Business Website</h3>
-
-                    <p>
-                        A sample business website
-                        concept designed to introduce
-                        services and connect with
-                        potential customers.
-                    </p>
-
-                    <span class="tag">Coming soon</span>
-                </div>
-
-            </div>
-
-            <div class="project-card">
-
-                <div class="project-image">👨‍💻</div>
-
-                <div class="project-info">
-                    <h3>Personal Portfolio</h3>
-
-                    <p>
-                        A sample portfolio concept
-                        for presenting skills,
-                        projects and professional
-                        information.
-                    </p>
-
-                    <span class="tag">Coming soon</span>
-                </div>
-
-            </div>
-
+          <article class="project-card">
+            <div class="project-preview">+</div>
+            <span class="project-tag">More Projects Coming</span>
+            <h3>Your Project Could Be Next</h3>
+            <p>
+              This space is ready for future website projects and
+              new creative work.
+            </p>
+            <a class="project-link" href="#contact">Discuss a Project →</a>
+          </article>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="section">
-    <div class="container">
-
-        <div class="section-title">
-            <h2>Why Choose PixelBuildPro?</h2>
-            <p>Our approach to every project.</p>
+    <section id="why-us">
+      <div class="container">
+        <div class="section-heading">
+          <small>Our Approach</small>
+          <h2>Why Choose PixelBuildPro?</h2>
+          <p>
+            We believe good websites should be easy to use,
+            visually clear and accessible on different devices.
+          </p>
         </div>
 
         <div class="why-grid">
-
-            <div class="why-item">
-                <h3>Mobile-Friendly</h3>
-                <p>
-                    We prioritize layouts that
-                    adapt to different screen sizes.
-                </p>
+          <div class="why-item">
+            <span class="check">✓</span>
+            <div>
+              <h3>Mobile-Friendly Layouts</h3>
+              <p>Designed with phone users and smaller screens in mind.</p>
             </div>
+          </div>
 
-            <div class="why-item">
-                <h3>Clean Design</h3>
-                <p>
-                    We focus on clear layouts
-                    and easy navigation.
-                </p>
+          <div class="why-item">
+            <span class="check">✓</span>
+            <div>
+              <h3>Modern Appearance</h3>
+              <p>Clean layouts and consistent visual styling.</p>
             </div>
+          </div>
 
-            <div class="why-item">
-                <h3>Clear Communication</h3>
-                <p>
-                    We aim to understand project
-                    requirements before starting.
-                </p>
+          <div class="why-item">
+            <span class="check">✓</span>
+            <div>
+              <h3>Clear Communication</h3>
+              <p>Project goals and website content should be easy to understand.</p>
             </div>
+          </div>
 
+          <div class="why-item">
+            <span class="check">✓</span>
+            <div>
+              <h3>Continuous Improvement</h3>
+              <p>We keep learning and improving our web-development skills.</p>
+            </div>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<section class="section contact" id="contact">
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="section-heading" style="margin:0 auto 20px">
+            <small>Get In Touch</small>
+            <h2>Have a Website Idea?</h2>
+          </div>
+
+          <p>
+            PixelBuildPro is open to discussing website ideas,
+            collaborations and suitable web-development projects.
+            Connect through our GitHub profile.
+          </p>
+
+          <a class="btn"
+             href="https://github.com/callmegiwadominion38-byte"
+             target="_blank" rel="noopener noreferrer">
+            Visit Our GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="container">
-
-        <h2>Have a Website Idea?</h2>
-
-        <p>
-            Let's discuss your project and explore
-            how we can bring your website idea
-            to life.
-        </p>
-
-        <a
-        href="https://wa.me/2349044663203"
-        class="btn"
-        target="_blank"
-        rel="noopener">
-            Contact Us on WhatsApp
-        </a>
-
+      <p>© <span id="year"></span> PixelBuildPro. Built with creativity and purpose.</p>
     </div>
-</section>
+  </footer>
 
-<footer>
-    <div class="container">
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
 
-        <p>
-            © 2026 <strong>PixelBuildPro</strong>.
-            All Rights Reserved.
-        </p>
+    menuBtn.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("show");
+      menuBtn.setAttribute("aria-expanded", isOpen);
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
 
-        <p>Website Design & Development</p>
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
 
-    </div>
-</footer>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
 
 </body>
 </html>
